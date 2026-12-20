@@ -1,0 +1,7 @@
+[mod]
+id = "horizon_cem"
+version = "0.1.0"
+priority = 100
+
+[compatibility]
+horizon_revision = "280c0ed1227262fda4972902acc7302334e3574d"
